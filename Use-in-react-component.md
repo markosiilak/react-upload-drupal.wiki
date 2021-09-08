@@ -1,4 +1,4 @@
-`<Dropzone
+<Dropzone
         multiple={false}
         maxFiles={1}
         getUploadParams={getUploadParams}
@@ -9,4 +9,4 @@
           dropzoneReject: { borderColor: 'red', backgroundColor: '#DAA' },
           inputLabel: (files, extra) => (extra.reject ? { color: 'red' } : {}),
         }}
-      />`
+      />
